@@ -1,0 +1,12 @@
+[
+  {
+    "name": "myLastFmClient",
+    "enable": true,
+    "configureAs": "client",
+    "data": {
+      "apiKey": "734a3ec61985c2cd5add52f5195b0919",
+      "secret": "98fdb6d54f75ac7d4064a60c18a5caec",
+      "redirectUri": "http://localhost:9078/lastfm/callback"
+    }
+  }
+]
